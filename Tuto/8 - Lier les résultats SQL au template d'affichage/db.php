@@ -3,7 +3,7 @@
 $host = 'localhost';
 $dbname = 'blog_n1';
 $username = 'root';
-$password = 'MUSTAPHA2004'; // Mot de passe root défini lors de l'installation de MySQL
+$password = 'Ahouzi2008'; // Mot de passe root défini lors de l'installation de MySQL
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $username, $password);

@@ -11,7 +11,6 @@ $sql = "
 $stmt = $pdo -> query($sql);
 $article = $stmt -> fetchall();
 
-$stmtCAtegories = $pdo ->query("select * from categorie order by libelle asc");
-$categorie = $stmtCAtegories -> fetchall();
+
 require 'index-template.php';
 ?>
